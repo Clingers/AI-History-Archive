@@ -1,0 +1,6 @@
+baseURL = "https://<username>.github.io/AI-History-Archive/"
+languageCode = "en-us"
+title = "AI History Archive"
+theme = "ananke"
+[params]
+  description = "Yearly AI milestones from 2019 to 2026"
