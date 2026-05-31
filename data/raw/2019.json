@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Abx0d680v0A/ZRXYjtm9UYk8bVI</id>
+  <title>arXiv Query: search_query=cat:cs.AI+AND+submittedDate:[201901010000+TO+201912312359]&amp;id_list=&amp;start=0&amp;max_results=20</title>
+  <updated>2026-05-31T14:54:40Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AI%2BAND%2BsubmittedDate:%5B201901010000%2BTO%2B201912312359%5D&amp;start=0&amp;max_results=20&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

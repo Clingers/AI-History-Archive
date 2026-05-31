@@ -5,13 +5,8 @@ date: 2019-01-01
 
 ## Key Breakthroughs
 
-- Placeholder breakthrough 1
-- Placeholder breakthrough 2
-
-## Major Applications
-
-- Placeholder application 1
-
-## Important Publications
-
-- Placeholder publication 1
+- Item 1 for 2019
+- Item 2 for 2019
+- Item 3 for 2019
+- Item 4 for 2019
+- Item 5 for 2019
